@@ -1,0 +1,14 @@
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\bin\Debug\net9.0\te24c_quiz.exe
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\bin\Debug\net9.0\te24c_quiz.deps.json
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\bin\Debug\net9.0\te24c_quiz.runtimeconfig.json
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\bin\Debug\net9.0\te24c_quiz.dll
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\bin\Debug\net9.0\te24c_quiz.pdb
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\obj\Debug\net9.0\te24c_quiz.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\obj\Debug\net9.0\te24c_quiz.AssemblyInfoInputs.cache
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\obj\Debug\net9.0\te24c_quiz.AssemblyInfo.cs
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\obj\Debug\net9.0\te24c_quiz.csproj.CoreCompileInputs.cache
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\obj\Debug\net9.0\te24c_quiz.dll
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\obj\Debug\net9.0\refint\te24c_quiz.dll
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\obj\Debug\net9.0\te24c_quiz.pdb
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\obj\Debug\net9.0\te24c_quiz.genruntimeconfig.cache
+c:\Users\harnoor.baler\Documents\Programmering 1\te24c_quiz\te24c_quiz\obj\Debug\net9.0\ref\te24c_quiz.dll
